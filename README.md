@@ -9,9 +9,4 @@ I’m an energy engineering graduate interested in process design and energy eff
 - [ProcessSize](https://ahmadzydanalhabsyi.github.io/processsize-web/) — Explore six preliminary sizing calculators with worked examples and calculation reports.
 - [ProcessSafe](https://ahmadzydanalhabsyi.github.io/processsafe-web/) — Practice hazard identification and HAZOP reviews using fictional scenarios.
 
-## Website
-
-GitHub Pages serves the static site from the root of the main branch. The home page is in `index.html`, case studies are in `projects/`, and independent tools are introduced in `lab/`. Shared styles and scripts are in `assets/`.
-
-For a local preview, run `python3 -m http.server 8000` in the repository root and open [localhost:8000](http://localhost:8000).
-
+You can try both tools in your browser without installing anything or signing in.
