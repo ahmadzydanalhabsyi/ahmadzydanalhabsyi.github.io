@@ -1,9 +1,9 @@
-
-
+@font-face{font-family:Plex;src:url('./fonts/plex-regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Plex;src:url('./fonts/plex-bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
 :root{--ink:#11243a;--text:#334155;--muted:#566579;--accent:#0f766e;--accent-dark:#0b5e58;--line:#cbd5e1;--light:#f8fafc;--surface:#fff;--tint:#e7f3f1;--max:1120px;--pad:clamp(20px,4.2vw,56px)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:22px}
-body{margin:0;background:var(--light);color:var(--ink);font:400 1rem/1.65 Arial,Arial,sans-serif}
+body{margin:0;background:var(--light);color:var(--ink);font:400 1rem/1.65 Plex,Arial,sans-serif}
 a{color:var(--accent);text-decoration:none;text-underline-offset:.2em}
 a:hover{text-decoration:underline}
 button,input{font:inherit}
@@ -654,7 +654,7 @@ h4{font-size:1.1rem}
 .print-choice{margin:12px 18px}
 .interactive .print-choice{display:none}
 .study-drawing{display:block;width:min(100%,570px);height:auto;margin:auto;padding:10px 0;overflow:visible}
-.study-drawing text{font-family:Arial,Arial,sans-serif;letter-spacing:-.015em}
+.study-drawing text{font-family:Plex,Arial,sans-serif;letter-spacing:-.015em}
 .study-pane h3{font-size:1.15rem;line-height:1.35;letter-spacing:-.014em}
 .study-pane p{margin:4px 0 0;font-size:.965rem;line-height:1.56}
 .study-pane .finding{padding:16px 20px 18px;background:#eff6f4;border-top:1px solid #d5e4df;border-radius:0 0 6px 6px}
@@ -828,9 +828,9 @@ h4{font-size:1.1rem}
 .report-figure img{max-height:310px;width:auto;object-fit:contain}
 .report-figure figcaption{padding:13px 17px;color:var(--text);border-top:1px solid #e0e9e7;font-size:.925rem;line-height:1.5;background:#f7faf9}
 .article-section p+.report-figure{margin-top:17px}
-.report-figure img[src$="rubica-assembly.jpg"]{width:78.13%;transform:rotate(-90deg);max-height:none;height:auto;margin-block:-10.93%}
-.report-figure .media-open:has(img[src$="rubica-assembly.jpg"]){max-width:490px;margin:auto;display:block;padding:22px}
-.report-figure img[src$="rubica-assembly.jpg"]{margin-inline:auto}
+.report-figure img[src$="rubica-assembly.webp"]{width:78.13%;transform:rotate(-90deg);max-height:none;height:auto;margin-block:-10.93%}
+.report-figure .media-open:has(img[src$="rubica-assembly.webp"]){max-width:490px;margin:auto;display:block;padding:22px}
+.report-figure img[src$="rubica-assembly.webp"]{margin-inline:auto}
 .solo-photo .report-figure{display:grid;grid-template-columns:1fr 1fr;align-items:center}
 .solo-photo .report-figure figcaption{border:0;background:white}
 .solo-photo .report-figure img{max-height:205px}
@@ -905,7 +905,7 @@ h4{font-size:1.1rem}
 .dialog-count{font-size:.9rem;font-weight:700;font-variant-numeric:tabular-nums;padding-left:6px}
 .dialog-stage{height:min(68dvh,730px);touch-action:pan-y pinch-zoom;container-type:size;border-radius:4px}
 .dialog-stage img{position:absolute;inset:0;margin:0;width:100%;height:100%;max-height:none;object-fit:contain}
-.dialog-stage .dialog-original[src$="rubica-assembly.jpg"]{top:50%;left:50%;width:100cqh;height:100cqw;max-width:none;transform:translate(-50%,-50%) rotate(-90deg)}
+.dialog-stage .dialog-original[src$="rubica-assembly.webp"]{top:50%;left:50%;width:100cqh;height:100cqw;max-width:none;transform:translate(-50%,-50%) rotate(-90deg)}
 .dialog-stage .step{position:absolute;top:50%;transform:translateY(-50%);height:46px;width:46px;background:#0c2138ce;color:white;border:1px solid #ffffff91;border-radius:50%;font:24px/1 system-ui;cursor:pointer;box-shadow:0 1px 6px #0003}
 .dialog-stage .back{left:10px}.dialog-stage .forward{right:10px}
 .dialog-stage .step:hover,.dialog-stage .step:focus-visible{background:#075a53}
@@ -918,8 +918,8 @@ body:has(.media-dialog[open]){overflow:hidden}
 }
 
 /* Petroleum editorial */
-
-:root{--ink:#101c1d;--accent:#09665c;--accent-dark:#003f39;--line:#cfddda;--text:#293b3b;--light:#f5f8f6;--tint:#e2f1ec;--night:#002f2e;--copper:#ffb67c;--headline:Arial,Arial,sans-serif;--max:1190px}
+@font-face{font-family:Manrope;src:url('./fonts/Manrope_700Bold.woff') format('woff');font-weight:700;font-display:swap}
+:root{--ink:#101c1d;--accent:#09665c;--accent-dark:#003f39;--line:#cfddda;--text:#293b3b;--light:#f5f8f6;--tint:#e2f1ec;--night:#002f2e;--copper:#ffb67c;--headline:Manrope,Arial,sans-serif;--max:1190px}
 html{scroll-padding-top:63px}
 h1,h2,h3,.wordmark,.company,.hero .roleline,.button,.all-projects,.site-nav a,.hero-education{font-family:var(--headline);font-weight:700}
 h1,h2,.wordmark{letter-spacing:-.045em}
@@ -1160,7 +1160,7 @@ h3{letter-spacing:-.026em}
 .report-figure .media-open{padding:0}
 .report-figure .media-open img{display:block;max-width:100%}
 .dialog-stage img,.photo-focus>img{object-fit:scale-down}
-.dialog-stage .dialog-original[src$="rubica-assembly.jpg"]{object-fit:contain}
+.dialog-stage .dialog-original[src$="rubica-assembly.webp"]{object-fit:contain}
 /* A separate cover layer fills the margins, leaving the photograph untouched. */
 .gallery-frame .media-open{position:absolute;inset:0}
 .gallery-frame .gallery-slide{position:relative}
@@ -1193,8 +1193,3 @@ h3{letter-spacing:-.026em}
 .catalog-label .status.early-development{color:#dae8e6}
 .release-version{font-variant-numeric:tabular-nums;font-size:.89rem}
 .page-status{gap:6px 12px}
-
-.experience-entry{grid-template-columns:minmax(0,1fr)}.experience-content{max-width:84ch}
-.credential-card{grid-template-columns: minmax(45px,12%) minmax(0,1fr)}
-.fallback{font:700 1rem Arial,sans-serif;color:var(--accent-dark);overflow-wrap:anywhere}
-.mark-art{display:grid;place-items:center;height:100%}.mark-art svg{width:85%}
